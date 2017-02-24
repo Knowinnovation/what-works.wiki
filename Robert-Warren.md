@@ -14,4 +14,4 @@ As a mentor, Warren attributes several characteristics to his success. He respec
 
 “You are the mentee’s friend,” he advises his fellow mentors. “You are there to get them through college and build confidence.” And according to Warren, they can really flourish after that.
 
-_ for Charlene's story._
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Charlene-Gray) for Charlene's story._
