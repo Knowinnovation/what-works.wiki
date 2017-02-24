@@ -18,4 +18,4 @@ Sabella has learned to respect the CSU environment for its emphasis on community
 
 Sabella has a tip for other mentors: “Words are really important. You can say the wrong thing about someone’s future. We need to listen to where our students want to go.”
 
-_ for Geraldine's story._
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Geraldine-Cochran) for Geraldine's story._
