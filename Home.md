@@ -1,3 +1,5 @@
 Throughout 2015 we had the chance to talk with many interesting, enthusiastic, and ingenious individuals. From the mouths of our interviewees, we have collected habits, environments, tools, and processes that can help other mentors broaden participation in underrepresented minorities in the scientific realm.
 
 Before diving into those collections, we wanted to share with you the stories themselves: who the mentors are, the situations that their students were in, the challenges they faced, and the ways they overcame them. Here you will find narrative accounts of each mentor’s success, as well as several mentee perspectives. We hope that you can read them and find wisdom, humor, and inspiration.
+
+You may browse the different stories using the menu on the right.
