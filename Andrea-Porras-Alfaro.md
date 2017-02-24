@@ -19,3 +19,5 @@ Porras-Alfaro insists on making herself available to her students. “I am here 
 As much as she loves mentoring in higher education, Porras-Alfaro is confident that even earlier stages of academic support are essential, along with programs such as Research Inspiring Student Excellence (RISE@WIU). “Research makes a difference,” she says confidently. “When you see students learning from other students in the lab, they just get a support group.”
  
 But in the end, it’s all about giving them wings. “I love to promote my students’ work,” says Porras-Alfaro with pride. “Because when you give ownership to your students, they fly."
+
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Terri-Tobias) for Terri's story._
