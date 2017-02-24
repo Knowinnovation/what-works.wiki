@@ -1,1 +1,1 @@
-© Copyright Knowinnovation
+© 2015 What Works: Weaving Mentoring into Teaching, Research, and Service - Knowinnovation
