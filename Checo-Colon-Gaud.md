@@ -12,4 +12,4 @@ Colon-Gaud encourages a relaxed, family-oriented environment in his lab. His off
  
 Colon-Gaud hopes that mentoring will soon get the attention it deserves. “I really wish we had the opportunity to work with every student until their cup was entirely full,” he says, citing the importance of support from universities and fellow faculty. According to Colon-Gaud, it is important to engage students with all faculty members, and encourage them to work hard for their opportunities – regardless of accent, nationality, or representation. And as mentors, Colon-Gaud recommends simply being excited about your field of study, and igniting that passion in your students. “I tell my students, if you can go out and put your hands in the water and your feet in the mud, there’s definitely a career for you in Aquatic Science.”
 
-_Click here for Damon's story._
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Damon-Mullis) for Damon's story._
