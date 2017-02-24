@@ -8,7 +8,7 @@ That was the case with Nigel Golden, an intern at the US Fish and Wildlife Servi
 
 “All he needed was some networking opportunities, exposure, and guidance,” Strickland says of his brief yet meaningful role as Nigel’s mentor. Having discussed his options and his potentials in the field, Nigel went on to work as a research assistant at UW, qualify as a forestry project specialist, perform work in Siberia studying climate change, and study environmental science and natural resource management in Germany, Poland, and Iceland. 
 
-“He graduated with dual majors in  wildlife ecology and biology,” says Strickland, adding that Nigel is now going on to get his !PhD at the University of Massachusetts in environmental conservation. “He’s living his dream, and he’s having fun. He’s not just a statistic.”
+“He graduated with dual majors in  wildlife ecology and biology,” says Strickland, adding that Nigel is now going on to get his PhD at the University of Massachusetts in environmental conservation. “He’s living his dream, and he’s having fun. He’s not just a statistic.”
 
 Strickland cites his ability to relate to his mentees as a root cause to his mentoring success. “Just like Nigel, I was a first generation college student,” he says. “He trusted me knowing that I wasn’t encouraging him to do something that I hadn’t done, or considered, or experienced previously.” And it’s that trust that provides a strong foundation for a positive mentorship. “Gaining that trust from the start makes them feel comfortable that they approach you and speak to you when need be,” Strickland declares. “Any information that my mentee discloses with me is confidential. I wouldn’t judge them. I keep an open mind, and I keep an open heart.”
 
