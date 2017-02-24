@@ -15,3 +15,5 @@ Regardless of style, Suarez has certain expectations of his students. They are r
 In regards to his success with Newton, Suarez knows what he did right. “Instead of letting him give up, I hired him as a part-time lab assistant for the summer. Now he’s co-author on a paper we’re in the process of submitting and he’s been accepted into graduate school. It’s about creating an environment where he felt that he was successful, and that he was encouraged to never give up.” 
 
 “I provided an opportunity,” says Suarez, “and that was the single most important thing.”
+
+_Click here for Newton's Story._
