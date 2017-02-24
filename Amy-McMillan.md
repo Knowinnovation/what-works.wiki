@@ -13,3 +13,5 @@ Of her mentoring technique, McMillan notes, “I don’t like to pry, but I list
 In fact, McMillan’s belief in failure is so strong that she shares her own failures with her students. “Usually I share with them at least one major mistake I’ve made. I’ve made many,” she laughs, “so I can usually pick one that is appropriate.” !McMillan tries to create an interactive and engaging environment, complete with peer-to-peer learning between students. It is also integral that the environment be non-threatening. “Humility is important,” she says. “You’re not always going to do it perfectly, and I’m okay with that.”
  
 For her fellow mentors, the 2015 recipient of the President’s Award for Excellence as an Undergraduate Research Mentor, has a piece of advice: “Don’t let other experiences influence you, other than teaching you how to be better at it. You have to ask. You have to advocate. You have to be involved.”
+
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Rodney-Duvra) for Rodney's story._
