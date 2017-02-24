@@ -14,4 +14,4 @@ Quintana-Ascencio understands the difficulties of letting students fly solo, in 
 
 “To me,” says Quintana-Ascencio, “the most exciting thing is to find a relevant question that will have some impact on our lives.” And if he can guide his students to finding that question, whatever it may be, then he has done his job well.
 
-_ for Betsey's story._
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Betsey-Boughton) for Betsey's story._
