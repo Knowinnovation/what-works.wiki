@@ -16,4 +16,4 @@ In regards to his success with Newton, Suarez knows what he did right. “Instea
 
 “I provided an opportunity,” says Suarez, “and that was the single most important thing.”
 
-_Click here for Newton's Story._
+_[Click here](https://github.com/Knowinnovation/what-works/wiki/Newton-Hood) for Newton's Story._
