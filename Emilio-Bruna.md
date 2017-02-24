@@ -1,6 +1,6 @@
 Emilio Bruna has the best job in the world: he is a faculty member at the University of Florida, but more importantly, he is a mentor.
 
-When he was just starting off in the field of mentoring, his very first !PhD student, Christine, became pregnant during her last year in the program. Understandably, she was concerned about finishing on time, if at all. But under Bruna’s guidance, Christine was able to stick to a plan that worked for her, and navigate through the remaining fieldwork. She completed her !PhD on time and, beyond that, won the Marianne Schmink Outstanding Dissertation Award.
+When he was just starting off in the field of mentoring, his very first PhD student, Christine, became pregnant during her last year in the program. Understandably, she was concerned about finishing on time, if at all. But under Bruna’s guidance, Christine was able to stick to a plan that worked for her, and navigate through the remaining fieldwork. She completed her PhD on time and, beyond that, won the Marianne Schmink Outstanding Dissertation Award.
 
 Bruna has always been proud of Christine’s accomplishment, but not because of his own role in it. His student faced a challenge and personally realized that she could overcome it. “And others saw her do it,” he says, “and do it award-winning well. Christine has become a real role model for other students in our program.”
 
