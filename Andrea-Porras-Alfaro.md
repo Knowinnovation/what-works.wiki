@@ -4,7 +4,7 @@ And so, when a young woman from Africa was struggling, Porras-Alfaro’s instinc
  
 Six years after the student graduated, Porras-Alfaro received a letter in the mail. “I am married,” it read. “I have children. You made a difference in my life. Thank you for being there for me when I needed you.”
  
-This letter had a strong impression on Porras-Alfaro. “Sometimes you don’t even realize that you’re doing something that impacted anyone,” she says, adding that it’s not just the academic achievements that mentors should brag about. “She has a business and a family, and she’s so proud of where she is, because she pulled through. It’s more than having a !PhD. It’s so much more than that.”
+This letter had a strong impression on Porras-Alfaro. “Sometimes you don’t even realize that you’re doing something that impacted anyone,” she says, adding that it’s not just the academic achievements that mentors should brag about. “She has a business and a family, and she’s so proud of where she is, because she pulled through. It’s more than having a PhD. It’s so much more than that.”
  
 Porras-Alfaro is very humble about her mentoring skills. “Most of the time it’s just listening,” she admits. “From my perspective, I don’t do much. I just take a little time to get to know them.” And she’s learned a lot about her students by doing just that. Porras-Alfaro has many first-generation college students, and they often lack self-confidence and preparation.
 
